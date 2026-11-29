@@ -8,7 +8,13 @@ El paquete reúne las 34 bases de datos que usa el libro, como marcos de datos y
 
 ## Instalación
 
-Mientras el paquete no esté en CRAN, se instala desde GitHub:
+El paquete está en CRAN y se instala con una instrucción:
+
+```r
+install.packages("agroestadistica")
+```
+
+La versión en desarrollo se instala desde GitHub:
 
 ```r
 install.packages("remotes")
